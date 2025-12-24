@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Invasion</title>
+  <link rel="stylesheet" href="../styles/styles.css" />
+
+</head>
+<body>
+<h1> Добро пожаловать в Invasion</h1>
+<div class="form-container" >
+<form class="start-page" action="game.html" method="get">
+    <label class="start-page"> Введите своё имя </label>
+    <br>
+    <input class="start-page" type="text"  name="player_name" required oninput="validateName(this)">
+    <br>
+    <button class="start-page" type="submit" onclick="submitButtonPressed()">Старт</button>
+    <button class="start-page" type="button" onclick="window.location.href = 'records.html'">Рекорды</button>
+</form>
+</div>
+<script src="../pagesJS/startPage.js">
+</script>
+</body>
+</html>

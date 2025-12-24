@@ -1,0 +1,116 @@
+html {
+    background: linear-gradient(135deg, #b2e8a5 0%, #23a80e 100%);
+    min-height: 100vh;
+}
+body {
+    font-family: 'Century Gothic', Century, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    min-height: calc(100vh - 40px);
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 2rem;
+}
+
+
+.form-container {
+    text-align: center;
+    font-family: Century;
+    font-size: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.form-container input{
+    text-align: center;
+    font-family: Century;
+    margin: 10px;
+    font-size: 36px;
+    background-color: inherit;
+    border-radius: 10px;
+    width: 80%; /* Добавлено для лучшего визуального контроля */
+    max-width: 400px; /* Добавлено для ограничения максимальной ширины */
+}
+
+p{
+    text-align: center;
+    font-family: Century;
+    font-size: 20px;
+}
+
+.form-container button{
+    font-size: 20px;
+    font-family: Century;
+    border-radius: 10px;
+    width: 80%; /* Добавлено для одинаковой ширины кнопок */
+    max-width: 400px; /* Добавлено для ограничения максимальной ширины */
+    margin: 5px 0; /* Добавлено для вертикальных отступов */
+}
+
+.form-container button {
+    background-color: mintcream;
+    font-size: 30px;
+}
+.form-container button:hover{
+    background-color: sandybrown;
+}
+
+.canvases{
+    text-align: center;
+}
+
+#canvasForHealth{
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.back-button button{
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-family: Century;
+    border-radius: 10px;
+    text-align: center;
+    background-color: mintcream;
+}
+
+.back-button button:hover {
+    background-color: sandybrown;
+}
+
+.table-records {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    margin: 2rem auto;
+}
+
+table{
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 25px;
+}
+
+th, tr, td{
+    border: 2px solid black;
+    border-radius: 5px;
+    text-align: center;
+    padding: 2px;
+}
